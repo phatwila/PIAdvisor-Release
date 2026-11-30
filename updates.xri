@@ -2,146 +2,178 @@
 <xri version="1.0">
    <!-- PIAdvisor PixInsight Update Repository -->
    <description>
-      <p>PIAdvisor update feed for PixInsight.</p>
-      <p>Status: Public package v1.8.1 published on 2026-11-22 02:09:23 UTC.</p>
-      <p>Clipboard image paste on Mac, unified shortcuts across all three platforms, and attachment fixes.</p>
+      <p>PIAdvisor 1.8 is the final release series that runs natively inside PixInsight. Supported through PixInsight 1.9.6 build 1719.</p>
+      <p>Status: Public package v1.8.2 published on 2026-11-30 05:57:22 UTC.</p>
+      <p>Final native PixInsight release in the 1.8 series, adding new model profiles, live OpenRouter reasoning efforts, editable reasoning effort with Default fallback, and a standalone-ready core.</p>
       <p>Changelog: https://piadvisor.net/changelog/</p>
    </description>
    <platform os="windows" arch="x64" version="1.8.9:1.9.4">
-      <package fileName="packages/PIAdvisor-windows-x64-1.8.1-20261122020635.zip" sha1="9774c1a2dc8f87c7be3192d6ea1e55b3d63ec7e6" releaseDate="20261122020635" type="module">
-         <title>PIAdvisor Module v1.8.1</title>
+      <package fileName="packages/PIAdvisor-windows-x64-1.8.2-20261130055153.zip" sha1="e144d754c78fcc92b912bc7d0d930115f66e5598" releaseDate="20261130055153" type="module">
+         <title>PIAdvisor Module v1.8.2</title>
          <remove>bin/PIAdvisor-pxm.dll
 bin/PIAdvisor-pxm.xsgn
 doc/tools/PIAdvisor/PIAdvisor.html</remove>
          <description>
-            <p>Clipboard image paste on Mac, unified shortcuts across all three platforms, and attachment fixes.</p>
+            <p>Final native PixInsight release in the 1.8 series, adding new model profiles, live OpenRouter reasoning efforts, editable reasoning effort with Default fallback, and a standalone-ready core.</p>
             <p>Highlights:</p>
-            <p>- On Mac, click the message box and press Cmd+V to paste a screenshot or PNG/JPEG image from the clipboard, matching Windows and Linux.</p>
-            <p>- Cmd+Enter and Ctrl+Enter both send on Mac, while Enter and Shift+Enter start a new line.</p>
-            <p>- Fixes extended Unicode characters in the message box when sending or editing.</p>
-            <p>- Attaching two open views with identical pixels, such as a fresh clone, now keeps a separate draft card for each view.</p>
+            <p>- PIAdvisor 1.8.2 is the final native PixInsight release, supported on Windows and Linux through PixInsight 1.9.6 build 1719 and on Apple silicon Macs from PixInsight 1.9.5 through 1.9.6 build 1719. Read the full update at https://piadvisor.net/news/pixinsight-and-piadvisor/.</p>
+            <p>- New setups default to gpt-6.2-sol on OpenAI and models/gemini-4-neon on Google Gemini. OpenRouter stays on deepseek/deepseek-v4.1-flash-1017.</p>
+            <p>- Added verified reasoning-effort profiles for gpt-6.2-sol, gpt-6.2-astra, gemini-4-neon, gemini-3-flash-preview, gemini-3.1-flash-lite-preview, and gemini-3.1-pro-preview-customtools, and updated cost tables for gpt-6.2-sol, gpt-6.2-astra, and gemini-4-neon.</p>
+            <p>- OpenRouter now shows every reasoning effort that the catalog advertises for a model, sorted from lowest to highest without clipping newer levels.</p>
+            <p>- The Reasoning effort box is now editable for unlisted models. If a provider rejects a custom value, PIAdvisor retries the request with Default and logs a Process Console note.</p>
+            <p>- Separated the core conversation, protocol, context, and measurement logic from PixInsight&apos;s PCL library so PIAdvisor can move to a standalone application next.</p>
+            <p>- Text handling now uses a bundled Unicode 15.1 library in place of PixInsight&apos;s PCL routines, and Help lists every network connection and the third-party licenses.</p>
+            <p>- Includes privacy and reliability fixes.</p>
             <p>Changelog: https://piadvisor.net/changelog/</p>
          </description>
       </package>
    </platform>
    <platform os="linux" arch="x64" version="1.8.9:1.9.4">
-      <package fileName="packages/PIAdvisor-linux-x64-1.8.1-20261122020635.zip" sha1="22934b21e2fafe12b1240a41cfb5725e2fbced8f" type="module" releaseDate="20261122020635">
-         <title>PIAdvisor Module v1.8.1</title>
+      <package fileName="packages/PIAdvisor-linux-x64-1.8.2-20261130055153.zip" sha1="56f9b85ce343d4f8fd2d483c7f73e73a9549e475" type="module" releaseDate="20261130055153">
+         <title>PIAdvisor Module v1.8.2</title>
          <remove>bin/PIAdvisor-pxm.so
 bin/PIAdvisor-pxm.xsgn
 doc/tools/PIAdvisor/PIAdvisor.html</remove>
          <description>
-            <p>Clipboard image paste on Mac, unified shortcuts across all three platforms, and attachment fixes.</p>
+            <p>Final native PixInsight release in the 1.8 series, adding new model profiles, live OpenRouter reasoning efforts, editable reasoning effort with Default fallback, and a standalone-ready core.</p>
             <p>Highlights:</p>
-            <p>- On Mac, click the message box and press Cmd+V to paste a screenshot or PNG/JPEG image from the clipboard, matching Windows and Linux.</p>
-            <p>- Cmd+Enter and Ctrl+Enter both send on Mac, while Enter and Shift+Enter start a new line.</p>
-            <p>- Fixes extended Unicode characters in the message box when sending or editing.</p>
-            <p>- Attaching two open views with identical pixels, such as a fresh clone, now keeps a separate draft card for each view.</p>
+            <p>- PIAdvisor 1.8.2 is the final native PixInsight release, supported on Windows and Linux through PixInsight 1.9.6 build 1719 and on Apple silicon Macs from PixInsight 1.9.5 through 1.9.6 build 1719. Read the full update at https://piadvisor.net/news/pixinsight-and-piadvisor/.</p>
+            <p>- New setups default to gpt-6.2-sol on OpenAI and models/gemini-4-neon on Google Gemini. OpenRouter stays on deepseek/deepseek-v4.1-flash-1017.</p>
+            <p>- Added verified reasoning-effort profiles for gpt-6.2-sol, gpt-6.2-astra, gemini-4-neon, gemini-3-flash-preview, gemini-3.1-flash-lite-preview, and gemini-3.1-pro-preview-customtools, and updated cost tables for gpt-6.2-sol, gpt-6.2-astra, and gemini-4-neon.</p>
+            <p>- OpenRouter now shows every reasoning effort that the catalog advertises for a model, sorted from lowest to highest without clipping newer levels.</p>
+            <p>- The Reasoning effort box is now editable for unlisted models. If a provider rejects a custom value, PIAdvisor retries the request with Default and logs a Process Console note.</p>
+            <p>- Separated the core conversation, protocol, context, and measurement logic from PixInsight&apos;s PCL library so PIAdvisor can move to a standalone application next.</p>
+            <p>- Text handling now uses a bundled Unicode 15.1 library in place of PixInsight&apos;s PCL routines, and Help lists every network connection and the third-party licenses.</p>
+            <p>- Includes privacy and reliability fixes.</p>
             <p>Changelog: https://piadvisor.net/changelog/</p>
          </description>
       </package>
    </platform>
    <platform os="windows" arch="x64" version="1.9.5:1.9.5">
-      <package fileName="packages/PIAdvisor-windows-x64-1.8.1-20261122020757.zip" sha1="885bbcf373e3dc8dee2dbce1e88d034688b636b8" type="module" releaseDate="20261122020757">
-         <title>PIAdvisor Module v1.8.1</title>
+      <package fileName="packages/PIAdvisor-windows-x64-1.8.2-20261130055434.zip" sha1="26d666601639e4379f4d51aa76c128354fdacd34" type="module" releaseDate="20261130055434">
+         <title>PIAdvisor Module v1.8.2</title>
          <remove>bin/PIAdvisor-pxm.dll
 bin/PIAdvisor-pxm.xsgn
 doc/tools/PIAdvisor/PIAdvisor.html</remove>
          <description>
-            <p>Clipboard image paste on Mac, unified shortcuts across all three platforms, and attachment fixes.</p>
+            <p>Final native PixInsight release in the 1.8 series, adding new model profiles, live OpenRouter reasoning efforts, editable reasoning effort with Default fallback, and a standalone-ready core.</p>
             <p>Highlights:</p>
-            <p>- On Mac, click the message box and press Cmd+V to paste a screenshot or PNG/JPEG image from the clipboard, matching Windows and Linux.</p>
-            <p>- Cmd+Enter and Ctrl+Enter both send on Mac, while Enter and Shift+Enter start a new line.</p>
-            <p>- Fixes extended Unicode characters in the message box when sending or editing.</p>
-            <p>- Attaching two open views with identical pixels, such as a fresh clone, now keeps a separate draft card for each view.</p>
+            <p>- PIAdvisor 1.8.2 is the final native PixInsight release, supported on Windows and Linux through PixInsight 1.9.6 build 1719 and on Apple silicon Macs from PixInsight 1.9.5 through 1.9.6 build 1719. Read the full update at https://piadvisor.net/news/pixinsight-and-piadvisor/.</p>
+            <p>- New setups default to gpt-6.2-sol on OpenAI and models/gemini-4-neon on Google Gemini. OpenRouter stays on deepseek/deepseek-v4.1-flash-1017.</p>
+            <p>- Added verified reasoning-effort profiles for gpt-6.2-sol, gpt-6.2-astra, gemini-4-neon, gemini-3-flash-preview, gemini-3.1-flash-lite-preview, and gemini-3.1-pro-preview-customtools, and updated cost tables for gpt-6.2-sol, gpt-6.2-astra, and gemini-4-neon.</p>
+            <p>- OpenRouter now shows every reasoning effort that the catalog advertises for a model, sorted from lowest to highest without clipping newer levels.</p>
+            <p>- The Reasoning effort box is now editable for unlisted models. If a provider rejects a custom value, PIAdvisor retries the request with Default and logs a Process Console note.</p>
+            <p>- Separated the core conversation, protocol, context, and measurement logic from PixInsight&apos;s PCL library so PIAdvisor can move to a standalone application next.</p>
+            <p>- Text handling now uses a bundled Unicode 15.1 library in place of PixInsight&apos;s PCL routines, and Help lists every network connection and the third-party licenses.</p>
+            <p>- Includes privacy and reliability fixes.</p>
             <p>Changelog: https://piadvisor.net/changelog/</p>
          </description>
       </package>
    </platform>
    <platform os="linux" arch="x64" version="1.9.5:1.9.5">
-      <package fileName="packages/PIAdvisor-linux-x64-1.8.1-20261122020757.zip" sha1="192e5ebddb61466dc645f30b9555d4602af01673" type="module" releaseDate="20261122020757">
-         <title>PIAdvisor Module v1.8.1</title>
+      <package fileName="packages/PIAdvisor-linux-x64-1.8.2-20261130055434.zip" sha1="5a08209c9f26c667c503f5a72c25875b3fb6b663" type="module" releaseDate="20261130055434">
+         <title>PIAdvisor Module v1.8.2</title>
          <remove>bin/PIAdvisor-pxm.so
 bin/PIAdvisor-pxm.xsgn
 doc/tools/PIAdvisor/PIAdvisor.html</remove>
          <description>
-            <p>Clipboard image paste on Mac, unified shortcuts across all three platforms, and attachment fixes.</p>
+            <p>Final native PixInsight release in the 1.8 series, adding new model profiles, live OpenRouter reasoning efforts, editable reasoning effort with Default fallback, and a standalone-ready core.</p>
             <p>Highlights:</p>
-            <p>- On Mac, click the message box and press Cmd+V to paste a screenshot or PNG/JPEG image from the clipboard, matching Windows and Linux.</p>
-            <p>- Cmd+Enter and Ctrl+Enter both send on Mac, while Enter and Shift+Enter start a new line.</p>
-            <p>- Fixes extended Unicode characters in the message box when sending or editing.</p>
-            <p>- Attaching two open views with identical pixels, such as a fresh clone, now keeps a separate draft card for each view.</p>
+            <p>- PIAdvisor 1.8.2 is the final native PixInsight release, supported on Windows and Linux through PixInsight 1.9.6 build 1719 and on Apple silicon Macs from PixInsight 1.9.5 through 1.9.6 build 1719. Read the full update at https://piadvisor.net/news/pixinsight-and-piadvisor/.</p>
+            <p>- New setups default to gpt-6.2-sol on OpenAI and models/gemini-4-neon on Google Gemini. OpenRouter stays on deepseek/deepseek-v4.1-flash-1017.</p>
+            <p>- Added verified reasoning-effort profiles for gpt-6.2-sol, gpt-6.2-astra, gemini-4-neon, gemini-3-flash-preview, gemini-3.1-flash-lite-preview, and gemini-3.1-pro-preview-customtools, and updated cost tables for gpt-6.2-sol, gpt-6.2-astra, and gemini-4-neon.</p>
+            <p>- OpenRouter now shows every reasoning effort that the catalog advertises for a model, sorted from lowest to highest without clipping newer levels.</p>
+            <p>- The Reasoning effort box is now editable for unlisted models. If a provider rejects a custom value, PIAdvisor retries the request with Default and logs a Process Console note.</p>
+            <p>- Separated the core conversation, protocol, context, and measurement logic from PixInsight&apos;s PCL library so PIAdvisor can move to a standalone application next.</p>
+            <p>- Text handling now uses a bundled Unicode 15.1 library in place of PixInsight&apos;s PCL routines, and Help lists every network connection and the third-party licenses.</p>
+            <p>- Includes privacy and reliability fixes.</p>
             <p>Changelog: https://piadvisor.net/changelog/</p>
          </description>
       </package>
    </platform>
    <platform os="macosx" arch="arm64" version="1.9.5:1.9.5">
-      <package fileName="packages/PIAdvisor-macosx-arm64-1.8.1-20261122020757.zip" sha1="2de4f58ff044bcde50e234b18c43c3c023e926b9" type="module" releaseDate="20261122020757">
-         <title>PIAdvisor Module v1.8.1</title>
+      <package fileName="packages/PIAdvisor-macosx-arm64-1.8.2-20261130055434.zip" sha1="3697fe05e9a1a0f2404d4951c718c350638edba0" type="module" releaseDate="20261130055434">
+         <title>PIAdvisor Module v1.8.2</title>
          <remove>bin/PIAdvisor-pxm.dylib
 bin/PIAdvisor-pxm.xsgn
 doc/tools/PIAdvisor/PIAdvisor.html</remove>
          <description>
-            <p>Clipboard image paste on Mac, unified shortcuts across all three platforms, and attachment fixes.</p>
+            <p>Final native PixInsight release in the 1.8 series, adding new model profiles, live OpenRouter reasoning efforts, editable reasoning effort with Default fallback, and a standalone-ready core.</p>
             <p>Highlights:</p>
-            <p>- On Mac, click the message box and press Cmd+V to paste a screenshot or PNG/JPEG image from the clipboard, matching Windows and Linux.</p>
-            <p>- Cmd+Enter and Ctrl+Enter both send on Mac, while Enter and Shift+Enter start a new line.</p>
-            <p>- Fixes extended Unicode characters in the message box when sending or editing.</p>
-            <p>- Attaching two open views with identical pixels, such as a fresh clone, now keeps a separate draft card for each view.</p>
+            <p>- PIAdvisor 1.8.2 is the final native PixInsight release, supported on Windows and Linux through PixInsight 1.9.6 build 1719 and on Apple silicon Macs from PixInsight 1.9.5 through 1.9.6 build 1719. Read the full update at https://piadvisor.net/news/pixinsight-and-piadvisor/.</p>
+            <p>- New setups default to gpt-6.2-sol on OpenAI and models/gemini-4-neon on Google Gemini. OpenRouter stays on deepseek/deepseek-v4.1-flash-1017.</p>
+            <p>- Added verified reasoning-effort profiles for gpt-6.2-sol, gpt-6.2-astra, gemini-4-neon, gemini-3-flash-preview, gemini-3.1-flash-lite-preview, and gemini-3.1-pro-preview-customtools, and updated cost tables for gpt-6.2-sol, gpt-6.2-astra, and gemini-4-neon.</p>
+            <p>- OpenRouter now shows every reasoning effort that the catalog advertises for a model, sorted from lowest to highest without clipping newer levels.</p>
+            <p>- The Reasoning effort box is now editable for unlisted models. If a provider rejects a custom value, PIAdvisor retries the request with Default and logs a Process Console note.</p>
+            <p>- Separated the core conversation, protocol, context, and measurement logic from PixInsight&apos;s PCL library so PIAdvisor can move to a standalone application next.</p>
+            <p>- Text handling now uses a bundled Unicode 15.1 library in place of PixInsight&apos;s PCL routines, and Help lists every network connection and the third-party licenses.</p>
+            <p>- Includes privacy and reliability fixes.</p>
             <p>Changelog: https://piadvisor.net/changelog/</p>
          </description>
       </package>
    </platform>
-   <platform os="windows" arch="x64" version="1.9.6:1.9.99">
-      <package fileName="packages/PIAdvisor-windows-x64-1.8.1-20261122020923.zip" sha1="b215de2e27a13d84ced4a28ec2e3b4c7c6b1792d" type="module" releaseDate="20261122020923">
-         <title>PIAdvisor Module v1.8.1</title>
+   <platform os="windows" arch="x64" version="1.9.6:1.9.6.1719">
+      <package fileName="packages/PIAdvisor-windows-x64-1.8.2-20261130055722.zip" sha1="3dce5e28c02a42ad35efc8503fc4fa6dffb1ca3d" type="module" releaseDate="20261130055722">
+         <title>PIAdvisor Module v1.8.2</title>
          <remove>bin/PIAdvisor-pxm.dll
 bin/PIAdvisor-pxm.xsgn
 doc/tools/PIAdvisor/PIAdvisor.html</remove>
          <description>
-            <p>Clipboard image paste on Mac, unified shortcuts across all three platforms, and attachment fixes.</p>
+            <p>Final native PixInsight release in the 1.8 series, adding new model profiles, live OpenRouter reasoning efforts, editable reasoning effort with Default fallback, and a standalone-ready core.</p>
             <p>Highlights:</p>
-            <p>- On Mac, click the message box and press Cmd+V to paste a screenshot or PNG/JPEG image from the clipboard, matching Windows and Linux.</p>
-            <p>- Cmd+Enter and Ctrl+Enter both send on Mac, while Enter and Shift+Enter start a new line.</p>
-            <p>- Fixes extended Unicode characters in the message box when sending or editing.</p>
-            <p>- Attaching two open views with identical pixels, such as a fresh clone, now keeps a separate draft card for each view.</p>
+            <p>- PIAdvisor 1.8.2 is the final native PixInsight release, supported on Windows and Linux through PixInsight 1.9.6 build 1719 and on Apple silicon Macs from PixInsight 1.9.5 through 1.9.6 build 1719. Read the full update at https://piadvisor.net/news/pixinsight-and-piadvisor/.</p>
+            <p>- New setups default to gpt-6.2-sol on OpenAI and models/gemini-4-neon on Google Gemini. OpenRouter stays on deepseek/deepseek-v4.1-flash-1017.</p>
+            <p>- Added verified reasoning-effort profiles for gpt-6.2-sol, gpt-6.2-astra, gemini-4-neon, gemini-3-flash-preview, gemini-3.1-flash-lite-preview, and gemini-3.1-pro-preview-customtools, and updated cost tables for gpt-6.2-sol, gpt-6.2-astra, and gemini-4-neon.</p>
+            <p>- OpenRouter now shows every reasoning effort that the catalog advertises for a model, sorted from lowest to highest without clipping newer levels.</p>
+            <p>- The Reasoning effort box is now editable for unlisted models. If a provider rejects a custom value, PIAdvisor retries the request with Default and logs a Process Console note.</p>
+            <p>- Separated the core conversation, protocol, context, and measurement logic from PixInsight&apos;s PCL library so PIAdvisor can move to a standalone application next.</p>
+            <p>- Text handling now uses a bundled Unicode 15.1 library in place of PixInsight&apos;s PCL routines, and Help lists every network connection and the third-party licenses.</p>
+            <p>- Includes privacy and reliability fixes.</p>
             <p>Changelog: https://piadvisor.net/changelog/</p>
          </description>
       </package>
    </platform>
-   <platform os="linux" arch="x64" version="1.9.6:1.9.99">
-      <package fileName="packages/PIAdvisor-linux-x64-1.8.1-20261122020923.zip" sha1="d2245245b813c7560c57ec6d6acc662a10af2ec4" type="module" releaseDate="20261122020923">
-         <title>PIAdvisor Module v1.8.1</title>
+   <platform os="linux" arch="x64" version="1.9.6:1.9.6.1719">
+      <package fileName="packages/PIAdvisor-linux-x64-1.8.2-20261130055722.zip" sha1="ca71262300b487f0c884a1114c3be5216c6b7991" type="module" releaseDate="20261130055722">
+         <title>PIAdvisor Module v1.8.2</title>
          <remove>bin/PIAdvisor-pxm.so
 bin/PIAdvisor-pxm.xsgn
 doc/tools/PIAdvisor/PIAdvisor.html</remove>
          <description>
-            <p>Clipboard image paste on Mac, unified shortcuts across all three platforms, and attachment fixes.</p>
+            <p>Final native PixInsight release in the 1.8 series, adding new model profiles, live OpenRouter reasoning efforts, editable reasoning effort with Default fallback, and a standalone-ready core.</p>
             <p>Highlights:</p>
-            <p>- On Mac, click the message box and press Cmd+V to paste a screenshot or PNG/JPEG image from the clipboard, matching Windows and Linux.</p>
-            <p>- Cmd+Enter and Ctrl+Enter both send on Mac, while Enter and Shift+Enter start a new line.</p>
-            <p>- Fixes extended Unicode characters in the message box when sending or editing.</p>
-            <p>- Attaching two open views with identical pixels, such as a fresh clone, now keeps a separate draft card for each view.</p>
+            <p>- PIAdvisor 1.8.2 is the final native PixInsight release, supported on Windows and Linux through PixInsight 1.9.6 build 1719 and on Apple silicon Macs from PixInsight 1.9.5 through 1.9.6 build 1719. Read the full update at https://piadvisor.net/news/pixinsight-and-piadvisor/.</p>
+            <p>- New setups default to gpt-6.2-sol on OpenAI and models/gemini-4-neon on Google Gemini. OpenRouter stays on deepseek/deepseek-v4.1-flash-1017.</p>
+            <p>- Added verified reasoning-effort profiles for gpt-6.2-sol, gpt-6.2-astra, gemini-4-neon, gemini-3-flash-preview, gemini-3.1-flash-lite-preview, and gemini-3.1-pro-preview-customtools, and updated cost tables for gpt-6.2-sol, gpt-6.2-astra, and gemini-4-neon.</p>
+            <p>- OpenRouter now shows every reasoning effort that the catalog advertises for a model, sorted from lowest to highest without clipping newer levels.</p>
+            <p>- The Reasoning effort box is now editable for unlisted models. If a provider rejects a custom value, PIAdvisor retries the request with Default and logs a Process Console note.</p>
+            <p>- Separated the core conversation, protocol, context, and measurement logic from PixInsight&apos;s PCL library so PIAdvisor can move to a standalone application next.</p>
+            <p>- Text handling now uses a bundled Unicode 15.1 library in place of PixInsight&apos;s PCL routines, and Help lists every network connection and the third-party licenses.</p>
+            <p>- Includes privacy and reliability fixes.</p>
             <p>Changelog: https://piadvisor.net/changelog/</p>
          </description>
       </package>
    </platform>
-   <platform os="macosx" arch="arm64" version="1.9.6:1.9.99">
-      <package fileName="packages/PIAdvisor-macosx-arm64-1.8.1-20261122020923.zip" sha1="e9faf1ac45d585b4994fe9eaaca14977d7c8297b" type="module" releaseDate="20261122020923">
-         <title>PIAdvisor Module v1.8.1</title>
+   <platform os="macosx" arch="arm64" version="1.9.6:1.9.6.1719">
+      <package fileName="packages/PIAdvisor-macosx-arm64-1.8.2-20261130055722.zip" sha1="d1aa20dd8dd12ddeee0a5757a8e2bf6d34e2e7ab" type="module" releaseDate="20261130055722">
+         <title>PIAdvisor Module v1.8.2</title>
          <remove>bin/PIAdvisor-pxm.dylib
 bin/PIAdvisor-pxm.xsgn
 doc/tools/PIAdvisor/PIAdvisor.html</remove>
          <description>
-            <p>Clipboard image paste on Mac, unified shortcuts across all three platforms, and attachment fixes.</p>
+            <p>Final native PixInsight release in the 1.8 series, adding new model profiles, live OpenRouter reasoning efforts, editable reasoning effort with Default fallback, and a standalone-ready core.</p>
             <p>Highlights:</p>
-            <p>- On Mac, click the message box and press Cmd+V to paste a screenshot or PNG/JPEG image from the clipboard, matching Windows and Linux.</p>
-            <p>- Cmd+Enter and Ctrl+Enter both send on Mac, while Enter and Shift+Enter start a new line.</p>
-            <p>- Fixes extended Unicode characters in the message box when sending or editing.</p>
-            <p>- Attaching two open views with identical pixels, such as a fresh clone, now keeps a separate draft card for each view.</p>
+            <p>- PIAdvisor 1.8.2 is the final native PixInsight release, supported on Windows and Linux through PixInsight 1.9.6 build 1719 and on Apple silicon Macs from PixInsight 1.9.5 through 1.9.6 build 1719. Read the full update at https://piadvisor.net/news/pixinsight-and-piadvisor/.</p>
+            <p>- New setups default to gpt-6.2-sol on OpenAI and models/gemini-4-neon on Google Gemini. OpenRouter stays on deepseek/deepseek-v4.1-flash-1017.</p>
+            <p>- Added verified reasoning-effort profiles for gpt-6.2-sol, gpt-6.2-astra, gemini-4-neon, gemini-3-flash-preview, gemini-3.1-flash-lite-preview, and gemini-3.1-pro-preview-customtools, and updated cost tables for gpt-6.2-sol, gpt-6.2-astra, and gemini-4-neon.</p>
+            <p>- OpenRouter now shows every reasoning effort that the catalog advertises for a model, sorted from lowest to highest without clipping newer levels.</p>
+            <p>- The Reasoning effort box is now editable for unlisted models. If a provider rejects a custom value, PIAdvisor retries the request with Default and logs a Process Console note.</p>
+            <p>- Separated the core conversation, protocol, context, and measurement logic from PixInsight&apos;s PCL library so PIAdvisor can move to a standalone application next.</p>
+            <p>- Text handling now uses a bundled Unicode 15.1 library in place of PixInsight&apos;s PCL routines, and Help lists every network connection and the third-party licenses.</p>
+            <p>- Includes privacy and reliability fixes.</p>
             <p>Changelog: https://piadvisor.net/changelog/</p>
          </description>
       </package>
    </platform>
 </xri>
-<Signature developerId="RayDetwiler" timestamp="2026-11-22T02:09:26.907Z" encoding="Base64">wtfh32vVQQefCL2cXiCTovBgrhzB0lH+NyFeoCMITy/6PwGlTdhDk5owiL62YTzyfFLfV8MIH+gx3ShkRrFEDA==</Signature>
+<Signature developerId="RayDetwiler" timestamp="2026-11-30T05:57:25.786Z" encoding="Base64">tQ/IHAo1haaMRdcpFTXKN1kNNCeOHvWszIXNeaSl/cqFYXI6pj4epFDjBnbCVRVBD8YZ8l5Xz3QjOStCpj9FCw==</Signature>

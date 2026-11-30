@@ -4,9 +4,9 @@ PixInsight update repository for **PIAdvisor**, a processing assistant that work
 
 | Platform | PixInsight |
 | :--- | :--- |
-| Windows x64 | 1.8.9 or later |
-| Linux x64 | 1.8.9 or later |
-| Mac with Apple silicon | 1.9.5 or later |
+| Windows x64 | 1.8.9 through 1.9.6 build 1719 |
+| Linux x64 | 1.8.9 through 1.9.6 build 1719 |
+| Mac with Apple silicon | 1.9.5 through 1.9.6 build 1719 |
 
 Download page: <https://phatwila.github.io/PIAdvisor-Release/>
 

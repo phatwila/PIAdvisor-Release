@@ -4,7 +4,7 @@
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <title>Download PIAdvisor</title>
-  <meta name="description" content="Install PIAdvisor in PixInsight through the PixInsight update system. Add the repository once, and PixInsight installs the module and its updates."/>
+  <meta name="description" content="Install PIAdvisor in PixInsight through the PixInsight update system. Add the repository once, and PixInsight installs the module."/>
   <link rel="icon" type="image/svg+xml" href="pia-mark.svg"/>
   <link rel="preload" href="fonts/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin/>
   <link rel="stylesheet" href="site.css"/>
@@ -99,11 +99,13 @@
 
   <main>
     <div class="container">
+      <p class="mac-notice"><strong>PixInsight update</strong> <span>PIAdvisor 1.8 is the final release series that runs natively inside PixInsight. It supports PixInsight up to 1.9.6 build 1719. <a href="https://piadvisor.net/news/pixinsight-and-piadvisor/">Read why the PixInsight integration is ending</a>.</span></p>
+
       <section class="hero" aria-labelledby="title">
         <div>
           <span class="eyebrow">Download</span>
           <h1 id="title">Install PIAdvisor in PixInsight</h1>
-          <p class="lede">PIAdvisor installs through the PixInsight update system on Windows, Linux and Mac. Add this repository once. PixInsight then installs the module and every later update for you.</p>
+          <p class="lede">PIAdvisor installs through the PixInsight update system on Windows, Linux and Mac. Add this repository once. PixInsight then installs the module for you.</p>
         </div>
         <div class="panel">
           <span class="field-label" id="repo-label">Repository URL</span>
@@ -136,8 +138,10 @@
         <div class="panel">
           <h3>Requirements</h3>
           <ul class="plain-list">
-            <li>Windows or Linux (x64): PixInsight 1.8.9 or later.</li>
-            <li>Mac with Apple silicon: PixInsight 1.9.5 or later. PIAdvisor does not support Intel Macs.</li>
+            <li>Windows or Linux (x64): PixInsight 1.8.9 through 1.9.6 build 1719.</li>
+            <li>Mac with Apple silicon: PixInsight 1.9.5 through 1.9.6 build 1719. PIAdvisor does not support Intel Macs.</li>
+            <li>Later PixInsight versions are not supported. PIAdvisor 1.8 was tested on PixInsight 1.9.6 build 1718. Build 1719 has no reported problems, but it was not tested.</li>
+            <li>I expect PIAdvisor&rsquo;s signature to be revoked, possibly before December 12, 2026. Once an installation receives the updated certified developer list, PixInsight stops loading PIAdvisor. To keep a working setup, don&rsquo;t upgrade PixInsight or accept certified developer list updates; that also means missing fixes and security updates.</li>
             <li>An API key from OpenAI, OpenRouter or Google Gemini, or a local model server such as Ollama or LM Studio. Your provider bills hosted usage directly.</li>
           </ul>
         </div>

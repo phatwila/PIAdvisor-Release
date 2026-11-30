@@ -119,6 +119,7 @@
 <li class="pidoc_tocSubitem"><a href="#__Acknowledgments_:_JSON_for_Modern_C__">8.6&emsp;JSON for Modern C++</a></li>
 <li class="pidoc_tocSubitem"><a href="#__Acknowledgments_:_stb_image_write_and_TweetNaCl__">8.7&emsp;stb_image_write and TweetNaCl</a></li>
 <li class="pidoc_tocSubitem"><a href="#__Acknowledgments_:_RFC_6234_Secure_Hash_Algorithms__">8.8&emsp;RFC 6234 Secure Hash Algorithms</a></li>
+<li class="pidoc_tocSubitem"><a href="#__Acknowledgments_:_unialgo_and_Unicode_Data_Files__">8.9&emsp;uni-algo and Unicode Data Files</a></li>
 </ul>
 </li>
 <li class="pidoc_tocItem"><a href="#__Troubleshooting__">9&emsp;Troubleshooting</a>
@@ -139,7 +140,7 @@
    <p class="pidoc_sectionToggleButton" onclick="pidoc_toggleSection( 'Introduction', this );">[hide]</p>
    <div id="Introduction">
 <p>PIAdvisor connects PixInsight to an AI model through OpenAI, OpenRouter, Google Gemini, or a local OpenAI-compatible server such as Ollama or LM Studio. For each question, PIAdvisor collects context from your open images: FITS keywords, processing history, astrometric solution, screen stretch and image statistics. It sends this context with your question, so the answer applies to your image and not to an average image.</p>
-<p>PIAdvisor supports Windows and Linux on x64 with PixInsight 1.8.9 or later, and Apple silicon Macs with PixInsight 1.9.5 or later. Intel Macs are not supported. PixInsight installs the PIAdvisor package that matches its version.</p>
+<p>PIAdvisor 1.8 is the final release series that runs natively inside PixInsight. It supports Windows and Linux on x64 with PixInsight 1.8.9 through 1.9.6 build 1719, and Apple silicon Macs with PixInsight 1.9.5 through 1.9.6 build 1719. Intel Macs are not supported. PixInsight installs the PIAdvisor package that matches its version.</p>
 <p>Typical questions:</p>
 
 <ul class="pidoc_list">
@@ -439,14 +440,14 @@
       <div id="__parameter004__">
 <div class="pidoc_parameter">
    <h4 class="pidoc_parameterTitle">3.4&emsp;Model</h4>
-<p>The model identifier, for example <span class="pidoc_code">gpt-6.1-terra</span>, <span class="pidoc_code">models/gemini-4-hydrogen</span> or <span class="pidoc_code">deepseek/deepseek-v4.1-flash-1017</span>. Click <em>Fetch Models</em> to load the models that your provider offers, or type an identifier. For a local server, type the exact name of a model that the server has loaded.</p>
+<p>The model identifier, for example <span class="pidoc_code">gpt-6.2-sol</span>, <span class="pidoc_code">models/gemini-4-neon</span> or <span class="pidoc_code">deepseek/deepseek-v4.1-flash-1017</span>. Click <em>Fetch Models</em> to load the models that your provider offers, or type an identifier. For a local server, type the exact name of a model that the server has loaded.</p>
 </div>
 
       </div>
       <div id="__parameter005__">
 <div class="pidoc_parameter">
    <h4 class="pidoc_parameterTitle">3.5&emsp;Reasoning effort</h4>
-<p>How long the model reasons before it answers. Higher effort reasons longer and costs more output tokens. <em>Default</em> sends no choice, so the model uses its own default. The list shows the efforts that the selected model supports; it is unavailable for a model without reasoning options. High, xhigh and max can make one answer take several minutes. Use <em>Default</em> for most work.</p>
+<p>How long the model reasons before it answers. Higher effort reasons longer and costs more output tokens. <em>Default</em> sends no choice, so the model uses its own default. The list shows known efforts for the selected model. For newer or unlisted models, leave <em>Default</em> or type a supported effort name; if the provider rejects it, PIAdvisor retries with <em>Default</em>. This field is unavailable for non-reasoning models. High, xhigh and max can make one answer take several minutes. Use <em>Default</em> for most work.</p>
 </div>
 
       </div>
@@ -572,7 +573,7 @@
       <div id="__parameter019__">
 <div class="pidoc_parameter">
    <h4 class="pidoc_parameterTitle">3.19&emsp;Installed version</h4>
-<p>The <em>Installed version</em> line below the settings sections shows the PIAdvisor release that you use and the state of the prompts, for example <span class="pidoc_code">Installed version: 1.8.1 | Prompt: default v8.26</span>. Point to it to see the full build identifier. Give this identifier when you ask for support.</p>
+<p>The <em>Installed version</em> line below the settings sections shows the PIAdvisor release that you use and the state of the prompts, for example <span class="pidoc_code">Installed version: 1.8.2 | Prompt: default v8.26</span>. Point to it to see the full build identifier. Give this identifier when you ask for support.</p>
 </div>
 
       </div>
@@ -893,8 +894,8 @@
 <p>For a new configuration, PIAdvisor uses these models:</p>
 
 <ul class="pidoc_list">
-<li>OpenAI: <span class="pidoc_code">gpt-6.1-terra</span></li>
-<li>Google Gemini: <span class="pidoc_code">models/gemini-4-hydrogen</span></li>
+<li>OpenAI: <span class="pidoc_code">gpt-6.2-sol</span></li>
+<li>Google Gemini: <span class="pidoc_code">models/gemini-4-neon</span></li>
 <li>OpenRouter: <span class="pidoc_code">deepseek/deepseek-v4.1-flash-1017</span></li>
 <li>OpenAI-compatible: no default. Type the name of a model that your server has loaded, for example <span class="pidoc_code">llama3.2</span>.</li>
 </ul>
@@ -1123,6 +1124,21 @@
 <p>THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS &quot;AS IS&quot; AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.</p>
 </div>
 
+<div class="pidoc_subsection" id="__Acknowledgments_:_unialgo_and_Unicode_Data_Files__">
+   <h4 class="pidoc_subsectionTitle">8.9&emsp;uni-algo and Unicode Data Files</h4>
+<p>uni-algo v1.2.0, public domain (Unlicense) or MIT License.</p>
+<p>Unicode Data License</p>
+<p>This software contains data derived from processing the Unicode data files. The following license applies to the data files: https://www.unicode.org/license.txt</p>
+<p>UNICODE, INC. LICENSE AGREEMENT - DATA FILES AND SOFTWARE</p>
+<p>See Terms of Use &lt;https://www.unicode.org/copyright.html&gt; for definitions of Unicode Inc.'s Data Files and Software.</p>
+<p>NOTICE TO USER: Carefully read the following legal agreement. BY DOWNLOADING, INSTALLING, COPYING OR OTHERWISE USING UNICODE INC.'S DATA FILES (&quot;DATA FILES&quot;), AND/OR SOFTWARE (&quot;SOFTWARE&quot;), YOU UNEQUIVOCALLY ACCEPT, AND AGREE TO BE BOUND BY, ALL OF THE TERMS AND CONDITIONS OF THIS AGREEMENT. IF YOU DO NOT AGREE, DO NOT DOWNLOAD, INSTALL, COPY, DISTRIBUTE OR USE THE DATA FILES OR SOFTWARE.</p>
+<p>COPYRIGHT AND PERMISSION NOTICE</p>
+<p>Copyright (c) 1991-2023 Unicode, Inc. All rights reserved. Distributed under the Terms of Use in https://www.unicode.org/copyright.html.</p>
+<p>Permission is hereby granted, free of charge, to any person obtaining a copy of the Unicode data files and any associated documentation (the &quot;Data Files&quot;) or Unicode software and any associated documentation (the &quot;Software&quot;) to deal in the Data Files or Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, and/or sell copies of the Data Files or Software, and to permit persons to whom the Data Files or Software are furnished to do so, provided that either (a) this copyright and permission notice appear with all copies of the Data Files or Software, or (b) this copyright and permission notice appear in associated Documentation.</p>
+<p>THE DATA FILES AND SOFTWARE ARE PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF THIRD PARTY RIGHTS. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR HOLDERS INCLUDED IN THIS NOTICE BE LIABLE FOR ANY CLAIM, OR ANY SPECIAL INDIRECT OR CONSEQUENTIAL DAMAGES, OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THE DATA FILES OR SOFTWARE.</p>
+<p>Except as contained in this notice, the name of a copyright holder shall not be used in advertising or otherwise to promote the sale, use or other dealings in these Data Files or Software without prior written authorization of the copyright holder.</p>
+</div>
+
    </div>
 </div>
 
@@ -1228,7 +1244,7 @@
 </div>
 
 <div id="footer">
-   <p>Generated by the PixInsight Documentation Compiler script version 1.8.1 on 2026-11-22 01:58:05 UTC</p>
+   <p>Generated by the PixInsight Documentation Compiler script version 1.8.1 on 2026-11-30 02:17:23 UTC</p>
 </div>
 <br/>
 <br/>
